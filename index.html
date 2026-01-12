@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Terms & Conditions | Kognix Technologies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ---------- THEME ---------- */
+:root{
+  --bg:#ffffff;
+  --card:#ffffff;
+  --text:#111827;
+  --muted:#6b7280;
+  --border:#e5e7eb;
+  --accent:#374151;
+}
+
+[data-theme="dark"]{
+  --bg:#0a0a0a;
+  --card:#1e1e1e;
+  --text:#f3f4f6;
+  --muted:#9ca3af;
+  --border:rgba(255,255,255,.08);
+  --accent:#e5e7eb;
+}
+
+/* ---------- BASE ---------- */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui}
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:.25s;
+}
+
+/* ---------- HEADER ---------- */
+header{
+  max-width:1100px;
+  margin:auto;
+  padding:28px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--border);
+}
+.brand{
+  font-weight:700;
+  font-size:20px;
+}
+.toggle{
+  font-size:13px;
+  padding:7px 14px;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:var(--card);
+  cursor:pointer;
+}
+
+/* ---------- LAYOUT ---------- */
+.container{
+  max-width:900px;
+  margin:50px auto 80px;
+  padding:0 20px;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:40px;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h1{
+  font-size:30px;
+  margin-bottom:6px;
+}
+.sub{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:30px;
+}
+
+h2{
+  font-size:18px;
+  margin-top:26px;
+  color:var(--accent);
+}
+
+p{
+  margin:10px 0;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  text-align:center;
+  margin-top:60px;
+  color:var(--muted);
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">Kognix Technologies</div>
+  <button class="toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h1>Terms & Conditions</h1>
+    <p class="sub">Effective Date: 08/01/2026</p>
+
+    <p>
+      These Terms & Conditions govern the use of the website and services
+      provided by <strong>Kognix Technologies</strong>. By accessing our
+      platform or engaging our services, you agree to be bound by these terms.
+    </p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By using our services, you confirm that you have read, understood,
+      and agreed to comply with these Terms and all applicable laws.
+    </p>
+
+    <h2>2. Scope of Services</h2>
+    <p>
+      Kognix Technologies provides technology services including software
+      development, IT consulting, AI/ML solutions, networking, and digital
+      transformation services.
+    </p>
+
+    <h2>3. Intellectual Property</h2>
+    <p>
+      All content, branding, designs, and materials available on this website
+      are the exclusive property of Kognix Technologies and may not be used
+      without prior written consent.
+    </p>
+
+    <h2>4. Confidentiality</h2>
+    <p>
+      Both parties agree to maintain the confidentiality of all proprietary
+      and sensitive information shared during the course of engagement.
+    </p>
+
+    <h2>5. Disclaimer</h2>
+    <p>
+      Our services are provided on an “as is” basis. We do not guarantee that
+      services will always be uninterrupted or error-free.
+    </p>
+
+    <h2>6. Limitation of Liability</h2>
+    <p>
+      To the maximum extent permitted by law, Kognix Technologies shall not be
+      liable for any indirect, incidental, or consequential damages arising
+      from the use of our services.
+    </p>
+
+    <h2>7. Payments & Refunds</h2>
+    <p>
+      All commercial terms including fees, billing cycles, and refunds are
+      governed by the respective service agreement or project contract.
+    </p>
+
+    <h2>8. Termination</h2>
+    <p>
+      We reserve the right to suspend or terminate services if these Terms are
+      violated or if unlawful activity is detected.
+    </p>
+
+    <h2>9. Governing Law</h2>
+    <p>
+      These Terms shall be governed by and interpreted in accordance with the
+      laws of <strong>India</strong>.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      For any legal or contractual queries, contact us at:  
+      <br><strong>kognixtechnologies@gmail.com</strong>
+    </p>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Kognix Technologies. All rights reserved.
+  </footer>
+</div>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const current = html.getAttribute("data-theme");
+  html.setAttribute("data-theme", current === "dark" ? "light" : "dark");
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
